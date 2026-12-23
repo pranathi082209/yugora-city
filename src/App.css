@@ -1,0 +1,236 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080f1e;
+  color: white;
+}
+
+.navbar {
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #101b30;
+}
+
+.navbar h2 {
+  color: #42e8c5;
+  letter-spacing: 2px;
+}
+
+.navbar h2 span {
+  color: white;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #101b30, #123c50);
+}
+
+.tag {
+  color: #42e8c5;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #42e8c5;
+}
+
+.hero p {
+  color: #b7c6d8;
+  line-height: 1.7;
+}
+
+button {
+  background: #42e8c5;
+  color: #081321;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modules {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.modules > p {
+  color: #aab8c9;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.module-card {
+  background: #142239;
+  padding: 25px;
+  border: 1px solid #263c55;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.module-icon {
+  font-size: 36px;
+}
+
+.module-card p {
+  color: #aab8c9;
+  min-height: 42px;
+  line-height: 1.5;
+}
+
+.module-card button {
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #101b30;
+  color: #aab8c9;
+}
+.government-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #080f1e, #123c50);
+}
+
+.government-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px;
+  background: #142239;
+  border: 1px solid #263c55;
+  border-radius: 16px;
+}
+
+.government-card h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.government-icon {
+  text-align: center;
+  font-size: 42px;
+  margin-top: 25px;
+}
+
+.government-subtitle,
+.security-note,
+.access-note {
+  color: #aab8c9;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.government-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.government-card label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.government-card input,
+.government-card select {
+  width: 100%;
+  padding: 13px;
+  color: white;
+  background: #080f1e;
+  border: 1px solid #36516e;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.government-card select option {
+  background: #142239;
+}
+
+.back-button {
+  background: transparent;
+  color: #42e8c5;
+  padding: 8px 0;
+}
+
+.government-submit:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.security-note {
+  margin-top: 22px;
+  font-size: 13px;
+}
+
+.access-note {
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.login-options {
+  margin-top: 35px;
+}
+
+.login-options h3 {
+  color: white;
+  margin-bottom: 18px;
+}
+
+.login-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.login-buttons button {
+  min-width: 190px;
+  padding: 15px 22px;
+  border: 1px solid #42e8c5;
+  background: #142239;
+  color: #42e8c5;
+  border-radius: 9px;
+}
+
+.login-buttons button:hover {
+  background: #42e8c5;
+  color: #081321;
+}
+
+@media (max-width: 500px) {
+  .login-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .login-buttons button {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+
